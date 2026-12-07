@@ -1,0 +1,388 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="Account" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\Account.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="AccountDiff" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\AccountDiff.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="AccountEvent" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\AccountEvent.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="AccountEvents" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\AccountEvents.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="AccountIds" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\AccountIds.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="AccountInfoByStateInit" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\AccountInfoByStateInit.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Accounts" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\Accounts.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="AccountStaking" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\AccountStaking.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="AccountState" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\AccountState.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="AccountTraces" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\AccountTraces.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="AddressInfo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\AddressInfo.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Auctions" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\Auctions.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="AuthToken" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\AuthToken.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="BatchBoc" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\BatchBoc.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="BlockchainAccountInspect" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\BlockchainAccountInspect.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="BlockchainBlock" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\BlockchainBlock.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="BlockchainBlockHeader" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\BlockchainBlockHeader.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="BlockchainBlocks" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\BlockchainBlocks.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="BlockchainBlockShards" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\BlockchainBlockShards.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="BlockchainBlockState" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\BlockchainBlockState.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="BlockchainConfig" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\BlockchainConfig.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="BlockchainRawAccount" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\BlockchainRawAccount.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="BlockData" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\BlockData.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="BoC" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\BoC.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="ChartPoints" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\ChartPoints.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="DecodedMessage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\DecodedMessage.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="DnsExpiring" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\DnsExpiring.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="DnsRecord" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\DnsRecord.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="DomainBids" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\DomainBids.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="DomainInfo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\DomainInfo.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Domains" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\Domains.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="EcPreview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\EcPreview.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="EmulationBoc" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\EmulationBoc.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Event" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\Event.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="FoundAccounts" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\FoundAccounts.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="GaslessConfig" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\GaslessConfig.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="GaslessSend" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\GaslessSend.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="InscriptionBalances" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\InscriptionBalances.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="InscriptionOpTemplate" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\InscriptionOpTemplate.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="InternalMessages" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\InternalMessages.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="JettonBalance" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\JettonBalance.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="JettonHolders" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\JettonHolders.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="JettonInfo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\JettonInfo.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Jettons" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\Jettons.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="JettonsBalances" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\JettonsBalances.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="JettonTransferPayload" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\JettonTransferPayload.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="ListBlockTransactions" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\ListBlockTransactions.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="LiteServerBlockProof" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\LiteServerBlockProof.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="LiteServerConfigAll" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\LiteServerConfigAll.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="LiteServerSendMessage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\LiteServerSendMessage.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="LiteServerSentMessage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\LiteServerSentMessage.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="LiteServerTime" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\LiteServerTime.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="LiteServerTransactions" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\LiteServerTransactions.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="MarketsRates" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\MarketsRates.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="MasterchainInfo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\MasterchainInfo.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="MasterchainInfoExt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\MasterchainInfoExt.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="MessageConsequences" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\MessageConsequences.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="MethodExecutionResult" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\MethodExecutionResult.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Multisig" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\Multisig.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Multisigs" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\Multisigs.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="NftCollection" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\NftCollection.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="NftCollections" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\NftCollections.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="NftItem" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\NftItem.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="NftItems" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\NftItems.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="OpenapiJson" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\openapi.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="OpenapiYml" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\openapi.yml;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="OutMsgQueueSizes" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\OutMsgQueueSizes.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="PublicKey" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\PublicKey.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="RawBlockchainConfig" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\RawBlockchainConfig.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="ReducedBlocks" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\ReducedBlocks.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Seqno" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\Seqno.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="ServiceStatus" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\ServiceStatus.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="ShardBlockProof" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\ShardBlockProof.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="ShardInfo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\ShardInfo.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="ShardsInfo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\ShardsInfo.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="SignRawParams" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\SignRawParams.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="StakingPool" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\StakingPool.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="StakingPoolHistory" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\StakingPoolHistory.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="StakingPools" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\StakingPools.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="StorageProviders" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\StorageProviders.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Subscriptions" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\Subscriptions.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="TokenRatesWrapper" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\TokenRatesWrapper.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="TonConnectPayload" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\TonConnectPayload.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="TonConnectProof" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\TonConnectProof.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="TonConnectStateInit" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\TonConnectStateInit.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Trace" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\Trace.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Transaction" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\Transaction.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Transactions" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\Transactions.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Validators" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Schemas\Validators.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>

@@ -1,0 +1,35 @@
+{
+  "mintable": true,
+  "total_supply": "5887105890579978",
+  "admin": {
+	"address": "0:DA6B1B6663A0E4D18CC8574CCD9DB5296E367DD9324706F3BBD9EB1CD2CAF0BF",
+	"name": "Ton foundation",
+	"is_scam": true,
+	"icon": "https://ton.org/logo.png",
+	"is_wallet": true
+  },
+  "metadata": {
+	"address": "0:0BB5A9F69043EEBDDA5AD2E946EB953242BD8F603FE795D90698CEEC6BFC60A0",
+	"name": "Wrapped TON",
+	"symbol": "WTON",
+	"decimals": "9",
+	"image": "https://bitcoincash-example.github.io/website/logo.png",
+	"description": "Wrapped Toncoin",
+	"social": [
+	  "https://t.me/durov_coin",
+	  "https://twitter.com/durov_coin"
+	],
+	"websites": [
+	  "https://durov.coin",
+	  "ton://durov-coin.ton"
+	],
+	"catalogs": [
+	  "https://coinmarketcap.com/currencies/drv/",
+	  "https://www.coingecko.com/en/coins/durov"
+	],
+	"custom_payload_api_uri": "https://claim-api.tonapi.io/jettons/TESTMINT"
+  },
+  "preview": "https://cache.tonapi.io/images/jetton.jpg",
+  "verification": "whitelist",
+  "holders_count": 2000
+}

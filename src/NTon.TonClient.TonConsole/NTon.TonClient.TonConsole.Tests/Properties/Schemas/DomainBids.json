@@ -1,0 +1,17 @@
+{
+  "data": [
+    {
+      "success": false,
+      "value": 1660050553,
+      "txTime": 1660050553,
+      "txHash": "e8b0e3fee4a26bd2317ac1f9952fcdc87dc08fdb617656b5202416323337372e",
+      "bidder": {
+        "address": "0:DA6B1B6663A0E4D18CC8574CCD9DB5296E367DD9324706F3BBD9EB1CD2CAF0BF",
+        "name": "Ton foundation",
+        "is_scam": true,
+        "icon": "https://ton.org/logo.png",
+        "is_wallet": true
+      }
+    }
+  ]
+}

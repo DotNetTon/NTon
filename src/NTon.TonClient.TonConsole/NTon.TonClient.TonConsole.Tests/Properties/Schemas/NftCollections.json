@@ -1,0 +1,29 @@
+{
+  "nft_collections": [
+    {
+      "address": "0:0BB5A9F69043EEBDDA5AD2E946EB953242BD8F603FE795D90698CEEC6BFC60A0",
+      "next_item_index": 1,
+      "owner": {
+        "address": "0:DA6B1B6663A0E4D18CC8574CCD9DB5296E367DD9324706F3BBD9EB1CD2CAF0BF",
+        "name": "Ton foundation",
+        "is_scam": true,
+        "icon": "https://ton.org/logo.png",
+        "is_wallet": true
+      },
+      "raw_collection_content": "1234567890",
+      "metadata": {
+	    "social_links": [],
+		"name": "name"
+	  },
+      "previews": [
+        {
+          "resolution": "100x100",
+          "url": "https://site.com/pic1.jpg"
+        }
+      ],
+      "approved_by": [
+        "getgems"
+      ]
+    }
+  ]
+}

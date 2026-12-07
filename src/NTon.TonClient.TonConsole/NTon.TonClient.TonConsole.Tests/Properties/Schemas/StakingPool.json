@@ -1,0 +1,27 @@
+{
+  "implementation": {
+    "name": "TON Whales",
+    "description": "Oldest pool with minimal staking amount 50 TON",
+    "url": "https://tonvalidators.org/",
+    "socials": [
+      "https://t.me/tonwhales"
+    ]
+  },
+  "pool": {
+    "address": "0:DA6B1B6663A0E4D18CC8574CCD9DB5296E367DD9324706F3BBD9EB1CD2CAF0BF",
+    "name": "Tonkeeper pool",
+    "total_amount": 9007199254740991,
+    "implementation": "whales",
+    "apy": 5.31,
+    "min_stake": 5000000000,
+    "cycle_start": 1678223064,
+    "cycle_end": 1678223064,
+    "verified": true,
+    "current_nominators": 10,
+    "max_nominators": 100,
+    "liquid_jetton_master": "0:0BB5A9F69043EEBDDA5AD2E946EB953242BD8F603FE795D90698CEEC6BFC60A0",
+    "nominators_stake": 5000000000,
+    "validator_stake": 5000000000,
+    "cycle_length": 1678223064
+  }
+}

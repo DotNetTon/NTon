@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NTon.DNS", "NTon.DNS\NTon.DNS.csproj", "{F41DC0FB-D953-4C68-B147-B29CF0BB19D0}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NTon.DNS.Tests", "NTon.DNS.Tests\NTon.DNS.Tests.csproj", "{3EB904A9-76D1-4CCD-A9AE-516D86680180}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NTon", "..\NTon\NTon\NTon.csproj", "{D6A224EB-0433-4749-BAAB-F4F58FC93FC1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F41DC0FB-D953-4C68-B147-B29CF0BB19D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F41DC0FB-D953-4C68-B147-B29CF0BB19D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F41DC0FB-D953-4C68-B147-B29CF0BB19D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F41DC0FB-D953-4C68-B147-B29CF0BB19D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3EB904A9-76D1-4CCD-A9AE-516D86680180}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EB904A9-76D1-4CCD-A9AE-516D86680180}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EB904A9-76D1-4CCD-A9AE-516D86680180}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EB904A9-76D1-4CCD-A9AE-516D86680180}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6A224EB-0433-4749-BAAB-F4F58FC93FC1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6A224EB-0433-4749-BAAB-F4F58FC93FC1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6A224EB-0433-4749-BAAB-F4F58FC93FC1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6A224EB-0433-4749-BAAB-F4F58FC93FC1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AC7ACD68-F918-43F7-B9AD-7A4A1942096A}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,17 @@
+{
+  "subscriptions": [
+    {
+      "address": "0:da6b1b6663a0e4d18cc8574ccd9db5296e367dd9324706f3bbd9eb1cd2caf0bf",
+      "wallet_address": "0:0BB5A9F69043EEBDDA5AD2E946EB953242BD8F603FE795D90698CEEC6BFC60A0",
+      "beneficiary_address": "0:E93E7D444180608B8520C00DC664383A387356FB6E16FDDF99DBE5E1415A574B",
+      "amount": 1000000000,
+      "period": 2592000,
+      "start_time": 1653996832,
+      "timeout": 10800,
+      "last_payment_time": 1653996834,
+      "last_request_time": 0,
+      "subscription_id": 217477,
+      "failed_attempts": 0
+    }
+  ]
+}

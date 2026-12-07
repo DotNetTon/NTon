@@ -1,0 +1,1 @@
+https://github.com/ton-blockchain/ton/blob/master/tl/generate/scheme/ton_api.tl

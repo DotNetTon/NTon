@@ -1,0 +1,23 @@
+{
+  "wallet": {
+    "address": "0:da6b1b6663a0e4d18cc8574ccd9db5296e367dd9324706f3bbd9eb1cd2caf0bf",
+    "account": {
+      "address": "0:da6b1b6663a0e4d18cc8574ccd9db5296e367dd9324706f3bbd9eb1cd2caf0bf",
+      "name": "Ton foundation",
+      "is_scam": true,
+      "icon": "https://ton.org/logo.png",
+      "is_wallet": true
+    },
+    "is_wallet": true,
+    "has_method_pubkey": true,
+    "has_method_seqno": true,
+    "names": [
+      "name"
+    ]
+  },
+  "next_resolver": "0:da6b1b6663a0e4d18cc8574ccd9db5296e367dd9324706f3bbd9eb1cd2caf0bf",
+  "sites": [
+    "http://12234.ton"
+  ],
+  "storage": "e8b0e3fee4a26bd2317ac1f9952fcdc87dc08fdb617656b5202416323337372e"
+}

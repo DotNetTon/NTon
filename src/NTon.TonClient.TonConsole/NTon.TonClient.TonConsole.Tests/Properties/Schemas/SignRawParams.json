@@ -1,0 +1,14 @@
+{
+  "relay_address": "0:da6b1b6663a0e4d18cc8574ccd9db5296e367dd9324706f3bbd9eb1cd2caf0bf",
+  "commission": "1000000",
+  "from": "0:da6b1b6663a0e4d18cc8574ccd9db5296e367dd9324706f3bbd9eb1cd2caf0bf",
+  "valid_until": 1717397217,
+  "messages": [
+    {
+      "address": "0:da6b1b6663a0e4d18cc8574ccd9db5296e367dd9324706f3bbd9eb1cd2caf0bf",
+      "amount": "1000000",
+      "payload": "te6ccgEBAQEAAgAAAA==",
+      "stateInit": "te6ccgEBAQEAAgAAAA=="
+    }
+  ]
+}

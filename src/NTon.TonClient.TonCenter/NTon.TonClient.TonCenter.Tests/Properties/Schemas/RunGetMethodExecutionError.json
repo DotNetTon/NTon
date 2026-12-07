@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "result": {
+    "@type": "smc.runResult",
+    "gas_used": 1234,
+    "stack": [
+	  [
+        "num",
+        "0x00"
+      ]
+    ],
+    "exit_code": 2,
+    "block_id": {
+      "@type": "ton.blockIdExt",
+      "workchain": -1,
+      "shard": "-9223372036854775808",
+      "seqno": 30699640,
+      "root_hash": "6LDj/uSia9IxesH5lS/NyH3Aj9thdla1ICQWMjM3Ny4=",
+      "file_hash": "6LDj/uSia9IxesH5lS/NyH3Aj9thdla1ICQWMjM3Ny4="
+    },
+    "last_transaction_id": {
+      "@type": "internal.transactionId",
+      "lt": "123456789",
+      "hash": "6LDj/uSia9IxesH5lS/NyH3Aj9thdla1ICQWMjM3Ny4="
+    }
+  },
+  "@extra": "1111111111.111111:1:1.111111111111111"
+}

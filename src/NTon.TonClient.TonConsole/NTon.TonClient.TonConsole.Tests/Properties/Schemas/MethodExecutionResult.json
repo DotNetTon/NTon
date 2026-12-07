@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "exit_code": 0,
+  "stack": [
+    {
+      "type": "cell",
+      "cell": "B5EE9C72010101010002000000"
+    },
+    {
+      "type": "num",
+      "num": "0xE8B0E3FEE4A26BD2317AC1F9952FCDC87DC08FDB617656B5202416323337372E"
+    },
+    {
+      "type": "tuple",
+      "tuple": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "nan"
+        }
+      ]
+    }
+  ],
+  "decoded": {
+    "public_key": "78748"
+  }
+}

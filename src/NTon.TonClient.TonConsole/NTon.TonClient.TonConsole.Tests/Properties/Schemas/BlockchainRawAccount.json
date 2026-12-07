@@ -1,0 +1,26 @@
+{
+  "address": "0:da6b1b6663a0e4d18cc8574ccd9db5296e367dd9324706f3bbd9eb1cd2caf0bf",
+  "balance": 123456789,
+  "extra_balance": {
+    "239": "663333333334"
+  },
+  "code": "B5EE9C72010101010002000000",
+  "data": "B5EE9C72010101010002000000",
+  "last_transaction_lt": 123456789,
+  "last_transaction_hash": "e8b0e3fee4a26bd2317ac1f9952fcdc87dc08fdb617656b5202416323337372e",
+  "frozen_hash": "e8b0e3fee4a26bd2317ac1f9952fcdc87dc08fdb617656b5202416323337372e",
+  "status": "active",
+  "storage": {
+    "used_cells": 567,
+    "used_bits": 567,
+    "used_public_cells": 567,
+    "last_paid": 1720860269,
+    "due_payment": 567
+  },
+  "libraries": [
+    {
+      "public": true,
+      "root": "B5EE9C72010101010002000000"
+    }
+  ]
+}

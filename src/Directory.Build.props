@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <Authors>NTon Contributors</Authors>
+    <Description>$(MSBuildProjectName) library for working with the TON blockchain in .NET.</Description>
+    <PackageTags>ton;blockchain;dotnet</PackageTags>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>LGPL-2.0-or-later</PackageLicenseExpression>
+  </PropertyGroup>
+</Project>

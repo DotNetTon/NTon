@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>14</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\NTon.TonClient.TonCenter\NTon.TonClient.TonCenter\NTon.TonClient.TonCenter.csproj" />
+    <ProjectReference Include="..\..\src\NTon.Wallets\NTon.Wallets\NTon.Wallets.csproj" />
+    <ProjectReference Include="..\..\src\NTon\NTon\NTon.csproj" />
+  </ItemGroup>
+
+</Project>

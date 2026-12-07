@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon.Dex.DeDust", "NTon.Dex.DeDust\NTon.Dex.DeDust.csproj", "{3615636D-AB8D-4FF5-85FD-5703ED223A3E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon.Dex.DeDust.Tests", "NTon.Dex.DeDust.Tests\NTon.Dex.DeDust.Tests.csproj", "{18E260CA-929D-4E45-9EB5-F1FBAF4A1C6B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon.Wallets.Tests", "..\NTon.Wallets\NTon.Wallets.Tests\NTon.Wallets.Tests.csproj", "{F851DC49-303A-0BAF-A92B-6595B761DD4F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon", "..\NTon\NTon\NTon.csproj", "{119F044F-F517-4839-B5CC-B83030375CAC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon.Wallets", "..\NTon.Wallets\NTon.Wallets\NTon.Wallets.csproj", "{3AEBCE2E-929D-57AD-1EF4-3D421A21AE6C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon.Jetton", "..\NTon.Jetton\NTon.Jetton\NTon.Jetton.csproj", "{E0AA2EE7-2BA2-D963-F25A-7CE8A55D6B46}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3615636D-AB8D-4FF5-85FD-5703ED223A3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3615636D-AB8D-4FF5-85FD-5703ED223A3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3615636D-AB8D-4FF5-85FD-5703ED223A3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3615636D-AB8D-4FF5-85FD-5703ED223A3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{18E260CA-929D-4E45-9EB5-F1FBAF4A1C6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18E260CA-929D-4E45-9EB5-F1FBAF4A1C6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18E260CA-929D-4E45-9EB5-F1FBAF4A1C6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18E260CA-929D-4E45-9EB5-F1FBAF4A1C6B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F851DC49-303A-0BAF-A92B-6595B761DD4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F851DC49-303A-0BAF-A92B-6595B761DD4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F851DC49-303A-0BAF-A92B-6595B761DD4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F851DC49-303A-0BAF-A92B-6595B761DD4F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{119F044F-F517-4839-B5CC-B83030375CAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{119F044F-F517-4839-B5CC-B83030375CAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{119F044F-F517-4839-B5CC-B83030375CAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{119F044F-F517-4839-B5CC-B83030375CAC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3AEBCE2E-929D-57AD-1EF4-3D421A21AE6C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AEBCE2E-929D-57AD-1EF4-3D421A21AE6C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AEBCE2E-929D-57AD-1EF4-3D421A21AE6C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AEBCE2E-929D-57AD-1EF4-3D421A21AE6C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E0AA2EE7-2BA2-D963-F25A-7CE8A55D6B46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E0AA2EE7-2BA2-D963-F25A-7CE8A55D6B46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E0AA2EE7-2BA2-D963-F25A-7CE8A55D6B46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E0AA2EE7-2BA2-D963-F25A-7CE8A55D6B46}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9B05B26A-AF2A-4921-B3E8-AA14E5F52EEB}
+	EndGlobalSection
+EndGlobal

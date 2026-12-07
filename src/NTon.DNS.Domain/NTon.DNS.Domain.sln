@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon.DNS.Domain", "NTon.DNS.Domain\NTon.DNS.Domain.csproj", "{ED883B50-2746-433C-821B-52B99B7B6D5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon.DNS.Domain.Tests", "NTon.DNS.Domain.Tests\NTon.DNS.Domain.Tests.csproj", "{2B4EFE54-D209-415B-BE20-9CA86661DCA6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon", "..\NTon\NTon\NTon.csproj", "{119F044F-F517-4839-B5CC-B83030375CAC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon.Wallets", "..\NTon.Wallets\NTon.Wallets\NTon.Wallets.csproj", "{3AEBCE2E-929D-57AD-1EF4-3D421A21AE6C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon.NFT", "..\NTon.NFT\NTon.NFT\NTon.NFT.csproj", "{42E79030-F925-62CF-A96E-0F56A26DE11A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon.DNS", "..\NTon.DNS\NTon.DNS\NTon.DNS.csproj", "{40BF7C54-82CE-5459-0DED-265087F4DC88}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon.Wallets.Tests", "..\NTon.Wallets\NTon.Wallets.Tests\NTon.Wallets.Tests.csproj", "{F851DC49-303A-0BAF-A92B-6595B761DD4F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED883B50-2746-433C-821B-52B99B7B6D5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED883B50-2746-433C-821B-52B99B7B6D5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED883B50-2746-433C-821B-52B99B7B6D5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED883B50-2746-433C-821B-52B99B7B6D5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B4EFE54-D209-415B-BE20-9CA86661DCA6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B4EFE54-D209-415B-BE20-9CA86661DCA6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B4EFE54-D209-415B-BE20-9CA86661DCA6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B4EFE54-D209-415B-BE20-9CA86661DCA6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{119F044F-F517-4839-B5CC-B83030375CAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{119F044F-F517-4839-B5CC-B83030375CAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{119F044F-F517-4839-B5CC-B83030375CAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{119F044F-F517-4839-B5CC-B83030375CAC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3AEBCE2E-929D-57AD-1EF4-3D421A21AE6C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AEBCE2E-929D-57AD-1EF4-3D421A21AE6C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AEBCE2E-929D-57AD-1EF4-3D421A21AE6C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AEBCE2E-929D-57AD-1EF4-3D421A21AE6C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42E79030-F925-62CF-A96E-0F56A26DE11A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42E79030-F925-62CF-A96E-0F56A26DE11A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42E79030-F925-62CF-A96E-0F56A26DE11A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42E79030-F925-62CF-A96E-0F56A26DE11A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{40BF7C54-82CE-5459-0DED-265087F4DC88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40BF7C54-82CE-5459-0DED-265087F4DC88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40BF7C54-82CE-5459-0DED-265087F4DC88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40BF7C54-82CE-5459-0DED-265087F4DC88}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F851DC49-303A-0BAF-A92B-6595B761DD4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F851DC49-303A-0BAF-A92B-6595B761DD4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F851DC49-303A-0BAF-A92B-6595B761DD4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F851DC49-303A-0BAF-A92B-6595B761DD4F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {82CD2F64-0B99-433A-B04F-6A0DA728FE25}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,30 @@
+{
+  "address": "0:da6b1b6663a0e4d18cc8574ccd9db5296e367dd9324706f3bbd9eb1cd2caf0bf",
+  "balance": 123456789,
+  "extra_balance": [
+    {
+      "amount": "1000000000",
+      "preview": {
+        "id": 239,
+        "symbol": "FMS",
+        "decimals": 5,
+        "image": "https://cache.tonapi.io/images/extra.jpg"
+      }
+    }
+  ],
+  "currencies_balance": {"USD": 1, "IDR": 1000},
+  "last_activity": 1720860269,
+  "status": "active",
+  "interfaces": [
+    "nft_sale"
+  ],
+  "name": "Ton foundation",
+  "is_scam": true,
+  "icon": "https://ton.org/logo.png",
+  "memo_required": true,
+  "get_methods": [
+    "get_item_data"
+  ],
+  "is_suspended": true,
+  "is_wallet": true
+}

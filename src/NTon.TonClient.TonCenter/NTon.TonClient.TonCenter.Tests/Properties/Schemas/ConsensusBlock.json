@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "result": {
+    "@type": "ext.blocks.consensusBlock",
+    "consensus_block": 30699640,
+    "timestamp": 1
+  },
+  "@extra": "1111111111.111111:1:1.111111111111111"
+}

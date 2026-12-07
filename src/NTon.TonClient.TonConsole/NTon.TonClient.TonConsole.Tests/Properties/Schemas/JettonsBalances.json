@@ -1,0 +1,46 @@
+{
+  "balances": [
+    {
+      "balance": "597968399",
+      "price": {
+        "prices": {
+          "TON": 1.3710752873163712
+        },
+        "diff_24h": {
+          "TON": "-1.28%"
+        },
+        "diff_7d": {
+          "TON": "-2.74%"
+        },
+        "diff_30d": {
+          "TON": "-0.56%"
+        }
+      },
+      "wallet_address": {
+        "address": "0:da6b1b6663a0e4d18cc8574ccd9db5296e367dd9324706f3bbd9eb1cd2caf0bf",
+        "name": "Ton foundation",
+        "is_scam": true,
+        "icon": "https://ton.org/logo.png",
+        "is_wallet": true
+      },
+      "jetton": {
+        "address": "0:0BB5A9F69043EEBDDA5AD2E946EB953242BD8F603FE795D90698CEEC6BFC60A0",
+        "name": "Wrapped TON",
+        "symbol": "WTON",
+        "decimals": 9,
+        "image": "https://cache.tonapi.io/images/jetton.jpg",
+        "verification": "whitelist",
+        "custom_payload_api_uri": "string",
+        "score": 1073741824
+      },
+      "extensions": [
+        "custom_payload",
+        "non_transferable"
+      ],
+      "lock": {
+        "amount": "597968399",
+        "till": 1678223064
+      }
+    }
+  ]
+}

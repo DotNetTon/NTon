@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NTon", "NTon\NTon.csproj", "{13EB1A5C-CE71-4F72-974D-523FB1F2EBCB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NTon.Tests", "NTon.Tests\NTon.Tests.csproj", "{7B1E5D79-561D-43AC-AD74-70A6B8E3FC53}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon.Benchmark", "NTon.Benchmark\NTon.Benchmark.csproj", "{567E8BB4-3A3E-4743-A7B3-1045EECEFFDD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{13EB1A5C-CE71-4F72-974D-523FB1F2EBCB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13EB1A5C-CE71-4F72-974D-523FB1F2EBCB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13EB1A5C-CE71-4F72-974D-523FB1F2EBCB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13EB1A5C-CE71-4F72-974D-523FB1F2EBCB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B1E5D79-561D-43AC-AD74-70A6B8E3FC53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B1E5D79-561D-43AC-AD74-70A6B8E3FC53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B1E5D79-561D-43AC-AD74-70A6B8E3FC53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B1E5D79-561D-43AC-AD74-70A6B8E3FC53}.Release|Any CPU.Build.0 = Release|Any CPU
+		{567E8BB4-3A3E-4743-A7B3-1045EECEFFDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{567E8BB4-3A3E-4743-A7B3-1045EECEFFDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{567E8BB4-3A3E-4743-A7B3-1045EECEFFDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{567E8BB4-3A3E-4743-A7B3-1045EECEFFDD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54A0D92B-8550-4DAE-A330-158E1BC1DC2C}
+	EndGlobalSection
+EndGlobal

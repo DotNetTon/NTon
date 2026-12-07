@@ -1,0 +1,111 @@
+name: .NET
+
+on:
+  push:
+    branches:
+      - master
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: Test solution
+        run: dotnet test --solution src/DotNetTon.sln --configuration Release
+
+  publish:
+    if: always() && github.event_name == 'push' && github.ref == 'refs/heads/master' && needs.test.result != 'cancelled'
+    needs: test
+    runs-on: ubuntu-latest
+    concurrency:
+      group: nuget-publish-master
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: Check for unpublished package versions
+        id: versions
+        shell: bash
+        run: |
+          set -euo pipefail
+          projects=(
+            "NTon|NTon/NTon/NTon.csproj"
+            "NTon.Wallets|NTon.Wallets/NTon.Wallets/NTon.Wallets.csproj"
+            "NTon.Jetton|NTon.Jetton/NTon.Jetton/NTon.Jetton.csproj"
+            "NTon.DNS|NTon.DNS/NTon.DNS/NTon.DNS.csproj"
+            "NTon.NFT|NTon.NFT/NTon.NFT/NTon.NFT.csproj"
+            "NTon.DNS.Domain|NTon.DNS.Domain/NTon.DNS.Domain/NTon.DNS.Domain.csproj"
+            "NTon.Dex.DeDust|NTon.Dex.DeDust/NTon.Dex.DeDust/NTon.Dex.DeDust.csproj"
+            "NTon.Dex.StonFi|NTon.Dex.StonFi/NTon.Dex.StonFi/NTon.Dex.StonFi.csproj"
+            "NTon.TonClient.TonCenter|NTon.TonClient.TonCenter/NTon.TonClient.TonCenter/NTon.TonClient.TonCenter.csproj"
+            "NTon.TonClient.TonConsole|NTon.TonClient.TonConsole/NTon.TonClient.TonConsole/NTon.TonClient.TonConsole.csproj"
+            "NTon.TonClient.TonStream|NTon.TonClient.TonStream/NTon.TonClient.TonStream/NTon.TonClient.TonStream.csproj"
+          )
+          packages_to_publish=()
+          for entry in "${projects[@]}"; do
+            IFS='|' read -r package_id project_path <<< "$entry"
+            version="$(dotnet msbuild "src/$project_path" -getProperty:Version)"
+            package_id_lower="${package_id,,}"
+            version_lower="${version,,}"
+            url="https://api.nuget.org/v3-flatcontainer/$package_id_lower/$version_lower/$package_id_lower.$version_lower.nupkg"
+            status="$(curl --silent --show-error --head --retry 3 --retry-all-errors --retry-delay 2 --output /dev/null --write-out '%{http_code}' "$url")"
+            case "$status" in
+              200) echo "$package_id $version is already published; skipping." ;;
+              404)
+                echo "$package_id $version is not published yet."
+                packages_to_publish+=("$package_id|$project_path|$version")
+                ;;
+              *) echo "NuGet returned HTTP $status while checking $package_id $version." >&2; exit 1 ;;
+            esac
+          done
+          {
+            echo "packages<<EOF"
+            printf '%s\n' "${packages_to_publish[@]}"
+            echo "EOF"
+            echo "has_packages=$([[ "${#packages_to_publish[@]}" -gt 0 ]] && echo true || echo false)"
+          } >> "$GITHUB_OUTPUT"
+      - name: NuGet login
+        if: steps.versions.outputs.has_packages == 'true'
+        uses: NuGet/login@v1
+        id: nuget-login
+        with:
+          user: ${{ secrets.NUGET_USER }}
+      - name: Pack and publish packages in dependency order
+        if: steps.versions.outputs.has_packages == 'true'
+        env:
+          NUGET_API_KEY: ${{ steps.nuget-login.outputs.NUGET_API_KEY }}
+          REPOSITORY_URL: ${{ github.server_url }}/${{ github.repository }}
+          PACKAGES: ${{ steps.versions.outputs.packages }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p artifacts
+          while IFS='|' read -r package_id project_path version; do
+            [[ -z "$package_id" ]] && continue
+            project="src/$project_path"
+            current_version="$(dotnet msbuild "$project" -getProperty:Version)"
+            if [[ "$current_version" != "$version" ]]; then
+              echo "Project version changed during workflow for $package_id: expected $version, found $current_version." >&2
+              exit 1
+            fi
+            dotnet pack "$project" \
+              --configuration Release \
+              --output artifacts \
+              -p:RepositoryUrl="$REPOSITORY_URL" \
+              -p:PackageProjectUrl="$REPOSITORY_URL"
+            dotnet nuget push "artifacts/$package_id.$version.nupkg" \
+              --api-key "$NUGET_API_KEY" \
+              --source https://api.nuget.org/v3/index.json \
+              --skip-duplicate
+          done <<< "$PACKAGES"

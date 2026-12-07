@@ -1,0 +1,1 @@
+https://github.com/ton-blockchain/ton/blob/master/crypto/block/block.tlb

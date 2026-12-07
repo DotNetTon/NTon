@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Version>1.0.0</Version>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>14</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\NTon.DNS\NTon.DNS\NTon.DNS.csproj" />
+    <ProjectReference Include="..\..\NTon.NFT\NTon.NFT\NTon.NFT.csproj" />
+    <ProjectReference Include="..\..\NTon.Wallets\NTon.Wallets\NTon.Wallets.csproj" />
+    <ProjectReference Include="..\..\NTon\NTon\NTon.csproj" />
+  </ItemGroup>
+
+</Project>

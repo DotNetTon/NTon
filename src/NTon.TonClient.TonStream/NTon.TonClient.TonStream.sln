@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon.TonClient.TonStream", "NTon.TonClient.TonStream\NTon.TonClient.TonStream.csproj", "{94BC790B-B720-44B2-B2A9-6AC183FB40CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon", "..\NTon\NTon\NTon.csproj", "{BF5FD845-E081-4D09-A9C2-558BF923822D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTon.TonClient.TonStream.Tests", "NTon.TonClient.TonStream.Tests\NTon.TonClient.TonStream.Tests.csproj", "{5B5C28E0-5026-46BC-94F9-C1DE7EB02187}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{94BC790B-B720-44B2-B2A9-6AC183FB40CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94BC790B-B720-44B2-B2A9-6AC183FB40CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94BC790B-B720-44B2-B2A9-6AC183FB40CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94BC790B-B720-44B2-B2A9-6AC183FB40CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF5FD845-E081-4D09-A9C2-558BF923822D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF5FD845-E081-4D09-A9C2-558BF923822D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF5FD845-E081-4D09-A9C2-558BF923822D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF5FD845-E081-4D09-A9C2-558BF923822D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B5C28E0-5026-46BC-94F9-C1DE7EB02187}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B5C28E0-5026-46BC-94F9-C1DE7EB02187}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B5C28E0-5026-46BC-94F9-C1DE7EB02187}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B5C28E0-5026-46BC-94F9-C1DE7EB02187}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

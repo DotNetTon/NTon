@@ -1,0 +1,12 @@
+{
+  "providers": [
+    {
+      "address": "0:DA6B1B6663A0E4D18CC8574CCD9DB5296E367DD9324706F3BBD9EB1CD2CAF0BF",
+      "accept_new_contracts": true,
+      "rate_per_mb_day": 50000000,
+      "max_span": 604800,
+      "minimal_file_size": 64,
+      "maximal_file_size": 10485760
+    }
+  ]
+}

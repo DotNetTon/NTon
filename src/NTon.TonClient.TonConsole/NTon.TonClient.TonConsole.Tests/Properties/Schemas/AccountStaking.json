@@ -1,0 +1,11 @@
+{
+  "pools": [
+    {
+      "pool": "0:DA6B1B6663A0E4D18CC8574CCD9DB5296E367DD9324706F3BBD9EB1CD2CAF0BF",
+      "amount": 10050000000000,
+      "pending_deposit": 500000000000,
+      "pending_withdraw": 500000000000,
+      "ready_withdraw": 500000000000
+    }
+  ]
+}

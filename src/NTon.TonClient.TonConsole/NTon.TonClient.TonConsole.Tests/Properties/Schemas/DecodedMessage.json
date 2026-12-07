@@ -1,0 +1,74 @@
+{
+  "destination": {
+    "address": "0:DA6B1B6663A0E4D18CC8574CCD9DB5296E367DD9324706F3BBD9EB1CD2CAF0BF",
+    "name": "Ton foundation",
+    "is_scam": true,
+    "icon": "https://ton.org/logo.png",
+    "is_wallet": true
+  },
+  "destination_wallet_version": "v3R2",
+  "ext_in_msg_decoded": {
+    "wallet_v3": {
+      "subwallet_id": 1,
+      "valid_until": 1,
+      "seqno": 1,
+      "raw_messages": [
+        {
+          "message": {
+            "boc": "B5EE9C72010101010002000000",
+            "decoded_op_name": "nft_transfer",
+            "op_code": "0xdeadbeaf",
+            "decoded_body": {"key":"value"}
+          },
+          "mode": 2
+        }
+      ]
+    },
+    "wallet_v4": {
+      "subwallet_id": 1,
+      "valid_until": 1,
+      "seqno": 1,
+      "op": 1,
+      "raw_messages": [
+        {
+          "message": {
+            "boc": "B5EE9C72010101010002000000",
+            "decoded_op_name": "nft_transfer",
+            "op_code": "0xdeadbeaf",
+            "decoded_body": {"key":"value"}
+          },
+          "mode": 2
+        }
+      ]
+    },
+    "wallet_v5": {
+      "valid_until": 1,
+      "raw_messages": [
+        {
+          "message": {
+            "boc": "B5EE9C72010101010002000000",
+            "decoded_op_name": "nft_transfer",
+            "op_code": "0xdeadbeaf",
+            "decoded_body": {"key":"value"}
+          },
+          "mode": 2
+        }
+      ]
+    },
+    "wallet_highload_v2": {
+      "subwallet_id": 1,
+      "bounded_query_id": "34254528475294857",
+      "raw_messages": [
+        {
+          "message": {
+            "boc": "B5EE9C72010101010002000000",
+            "decoded_op_name": "nft_transfer",
+            "op_code": "0xdeadbeaf",
+            "decoded_body": {"key":"value"}
+          },
+          "mode": 2
+        }
+      ]
+    }
+  }
+}

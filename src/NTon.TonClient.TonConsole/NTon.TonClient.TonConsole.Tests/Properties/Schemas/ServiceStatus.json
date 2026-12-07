@@ -1,0 +1,5 @@
+{
+  "rest_online": true,
+  "indexing_latency": 100,
+  "last_known_masterchain_seqno": 123456
+}

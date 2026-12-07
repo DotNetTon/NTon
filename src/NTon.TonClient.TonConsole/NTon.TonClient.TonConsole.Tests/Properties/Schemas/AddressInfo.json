@@ -1,0 +1,13 @@
+{
+  "raw_form": "0:DA6B1B6663A0E4D18CC8574CCD9DB5296E367DD9324706F3BBD9EB1CD2CAF0BF",
+  "bounceable": {
+    "b64": "EQDaaxtmY6Dk0YzIV0zNnbUpbjZ92TJHBvO72esc0srwv8K2",
+    "b64url": "EQDaaxtmY6Dk0YzIV0zNnbUpbjZ92TJHBvO72esc0srwv8K2"
+  },
+  "non_bounceable": {
+    "b64": "UQDaaxtmY6Dk0YzIV0zNnbUpbjZ92TJHBvO72esc0srwv59z",
+    "b64url": "UQDaaxtmY6Dk0YzIV0zNnbUpbjZ92TJHBvO72esc0srwv59z"
+  },
+  "given_type": "raw_form",
+  "test_only": false
+}

@@ -1,0 +1,23 @@
+{
+  "code": "B5EE9C72010101010002000000",
+  "disassembled_code": "string",
+  "code_hash": "E8B0E3FEE4A26BD2317AC1F9952FCDC87DC08FDB617656B5202416323337372E",
+  "methods": [
+    {
+      "id": 1234567890,
+      "method": "get_something"
+    }
+  ],
+  "compiler": "func",
+  "source": {
+    "files": [
+      {
+        "name": "string",
+        "content": "string",
+        "is_entrypoint": false,
+        "is_std_lib": false,
+        "include_in_command": false
+      }
+    ]
+  }
+}
