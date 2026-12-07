@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>14</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\NTon.Adnl.DHT\NTon.Adnl.DHT\NTon.Adnl.DHT.csproj" />
+    <ProjectReference Include="..\..\NTon.Adnl.RLDP\NTon.Adnl.RLDP\NTon.Adnl.RLDP.csproj" />
+    <ProjectReference Include="..\..\NTon.Adnl\NTon.Adnl\NTon.Adnl.csproj" />
+    <ProjectReference Include="..\..\NTon.DNS\NTon.DNS\NTon.DNS.csproj" />
+    <ProjectReference Include="..\..\NTon\NTon\NTon.csproj" />
+  </ItemGroup>
+
+</Project>
